@@ -19,7 +19,7 @@ and built around the hardware addresses found in IMADOS 1.41.
 ```
 beebasm -i CHESS.asm -do CHESS.ssd -v        ; builds the file CHESS into a disc image
 Use the py tool from Tools to convert in a System5 compatible .ssd.
-![Link](/Acorn-System5-Emulator/main/Tools/bbc_ssd_to_system5py)
+ssdTool [link](/Acorn-System5-Emulator/main/Tools/bbc_ssd_to_system5py)
 ```
 
 Put the file `CHESS` on a floppy (load = exec = `&2C00`) and start it with
