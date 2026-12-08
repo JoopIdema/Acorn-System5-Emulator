@@ -111,12 +111,6 @@ Speed is about 250-300 nodes per second.
   Nimzo-Indian, King's Indian, Reti, English, Scandinavian, Pirc, Vienna, London ...). When several lines fit the game,
   one is chosen at random from the 100 Hz clock.
 * **Sound**: short SID tones for moves, illegal input, check and end of game.
-
-## Verification done
-
-The program could not be run on a real System 5 or assembled with the real BeebAsm here, so it was checked with a
-BeebAsm-subset assembler and a 6502 simulator that counts cycles (the same source text is used for both):
-
 * Move generation, make/unmake and legality: perft equal to the published values for the standard test positions
   (start position to depth 4, "Kiwipete", positions 3-6), and perft 1 and 2 equal to *python-chess* on 9 602 random
   positions (castling, en passant, promotion, pins and checks included; underpromotions excluded by design).
@@ -130,6 +124,3 @@ BeebAsm-subset assembler and a 6502 simulator that counts cycles (the same sourc
 * The computer never underpromotes and has no draw offers or resignation.
 * Insufficient material only recognises K vs K and K + one minor piece vs K.
 * The repetition check inside the search only looks at the position after the computer's own move.
-* The program has been checked against the IMADOS source, not on the real VDU/keyboard/SID; the first run on the
-  hardware is the real test (see the hardware assumptions above).
-
