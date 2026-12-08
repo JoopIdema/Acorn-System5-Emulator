@@ -68,7 +68,7 @@ All levels add a quiescence search (captures), so the stated depth is the *minim
 The levels are the tables `lv_depth`, `lv_tlo` and `lv_thi` at the end of the user interface code; change them as you like.
 Speed is about 250-300 nodes per second.
 
-## Hardware assumptions (all taken from IMADOS 1.41, check them on the real machine)
+## Hardware
 
 | Item | Address / value |
 |------|-----------------|
